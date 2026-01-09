@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тигова — Виртуальное Микрогосударство</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --tigova-green: #2ecc71;
+            --tigova-red: #e74c3c;
+            --tigova-white: #ffffff;
+            --tigova-dark: #2c3e50;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80') no-repeat center center/cover;
+            height: 60vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .flag-preview {
+            width: 200px;
+            height: 120px;
+            border: 2px solid white;
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        .stripe { height: 33.33%; width: 100%; }
+        .green { background-color: var(--tigova-green); }
+        .white { background-color: var(--tigova-white); position: relative; }
+        .red { background-color: var(--tigova-red); }
+        
+        .stars {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: gold;
+            font-size: 20px;
+        }
+
+        h1 { font-family: 'Montserrat', sans-serif; font-size: 3rem; margin: 10px 0; }
+        .subtitle { font-size: 1.2rem; max-width: 600px; }
+
+        nav {
+            background: var(--tigova-dark);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 { border-left: 5px solid var(--tigova-green); padding-left: 15px; color: var(--tigova-dark); }
+
+        .download-box {
+            text-align: center;
+            padding: 50px 20px;
+            background: #eef2f3;
+            border-radius: 15px;
+        }
+
+        .btn-download {
+            background-color: var(--tigova-green);
+            color: white;
+            padding: 20px 40px;
+            font-size: 1.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            display: inline-block;
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-weight: bold;
+            box-shadow: 0 10px 20px rgba(46, 204, 113, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(46, 204, 113, 0.4);
+            background-color: #27ae60;
+        }
+
+        .lang-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        .lang-table th, .lang-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        .lang-table th { background-color: var(--tigova-dark); color: white; }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .tg-link {
+            background-color: #0088cc;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--tigova-dark);
+            color: white;
+        }
+
+        .city-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .city-card {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            border-top: 3px solid var(--tigova-green);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="flag-preview">
+        <div class="stripe green"></div>
+        <div class="stripe white"><div class="stars">★★★★</div></div>
+        <div class="stripe red"></div>
+    </div>
+    <h1>ТИГОВА</h1>
+    <p class="subtitle">Виртуальное микрогосударство, основанное на принципах суверенитета и стратегического развития.</p>
+</header>
+
+<nav>
+    <a href="#about">О нас</a>
+    <a href="#structure">Устройство</a>
+    <a href="#language">Язык</a>
+    <a href="#download">Скачать APK</a>
+    <a href="#contacts">Контакты</a>
+</nav>
+
+<div class="container">
+
+    <section id="download" class="download-box">
+        <h2>Банковская система Тиговы</h2>
+        <p>Скачайте официальное приложение <strong>Ashte Bank</strong> для управления вашими Тигами.</p>
+        <a href="Ashte Bank.apk" class="btn-download" download>СКАЧАТЬ APK (Зеленая Кнопка)</a>
+        <p style="margin-top:15px; font-size: 0.8rem; color: #777;">Версия: 1.0.0 | Безопасно для установки</p>
+    </section>
+
+    <section id="about">
+        <h2>История и Символика</h2>
+        <p>Тигова была основана 18 февраля 2021 года в городе "Хрустальный". Название образовано из первых слогов имен основателей: <strong>Ти</strong>мур, <strong>Го</strong>рдей и <strong>Ва</strong>н.</p>
+        
+        <h3>Наш Флаг</h3>
+        <ul>
+            <li><strong>Зелёный:</strong> Природа и жизнь.</li>
+            <li><strong>Белый:</strong> Чистота и мудрость.</li>
+            <li><strong>Красный:</strong> Братство и единство.</li>
+            <li><strong>4 Звезды:</strong> Символ наших официальных городов.</li>
+        </ul>
+    </section>
+
+    <section id="structure">
+        <h2>Государственное устройство</h2>
+        <p><strong>Президент:</strong> Ремесков Тимур</p>
+        <p><strong>Министр Безопасности:</strong> Пахомов Владислав</p>
+        <p>С 2026 года Тигова перешла на исключительно мирный путь развития. Все военные силы преобразованы в <strong>СТК (Стратегический Тиговской Комплекс)</strong>.</p>
+        
+        <h3>Наши города</h3>
+        <div class="city-grid">
+            <div class="city-card"><strong>Мечта</strong><br>Столица, 7 чел.</div>
+            <div class="city-card"><strong>Кинь</strong><br>Культурный центр.</div>
+            <div class="city-card"><strong>Новоградск</strong><br>База СТК.</div>
+            <div class="city-card"><strong>Калин</strong><br>Центр безопасности.</div>
+        </div>
+    </section>
+
+    <section id="language">
+        <h2>Тиговской язык (Хтерно)</h2>
+        <p>Уникальная лингвистическая система, созданная как шифр, но ставшая народным достоянием.</p>
+        <p><em>Правило:</em> Русское слово сокращается и добавляется частица (хте, хде, ште и др.) в зависимости от окончания.</p>
+        <table class="lang-table">
+            <tr><th>Слово</th><th>Тиговской</th></tr>
+            <tr><td>Привет</td><td>Привхде</td></tr>
+            <tr><td>Как дела?</td><td>Какхде делхте?</td></tr>
+            <tr><td>Тигова</td><td>Тигохте</td></tr>
+        </table>
+    </section>
+
+    <section id="contacts">
+        <h2>Связь с правительством</h2>
+        <p>Следите за новостями в нашем официальном канале:</p>
+        <div class="social-links">
+            <a href="https://t.me/tigovanews" class="tg-link" target="_blank">Telegram: Tigova News</a>
+        </div>
+        <p style="text-align:center; margin-top:20px;">
+            Также ищите нас в YouTube, TikTok и VK через ссылки в Телеграме.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2021-2026 Виртуальное Микрогосударство Тигова</p>
+    <p>Основано на идеологии Суверенитизма</p>
+</footer>
+
+</body>
+</html>
